@@ -6,6 +6,7 @@ Każdy wpis z ćwiczeniem ma tu własny folder z numerem wpisu.
 | Folder | Wpis | Co przećwiczysz |
 |---|---|---|
 | [K-0001-importer-zadan](K-0001-importer-zadan/) | Claude Code w praktyce: od pustego repozytorium do sprawdzonej zmiany | jedna zmiana kodu z Claude Code od testu do commita |
+| [K-0003-skill-dokumentacja](K-0003-skill-dokumentacja/) | Claude Code skills: zbuduj skill sprawdzający dokumentację projektu | własny skill i sprawdzenie, kiedy agent go włącza |
 
 Dane w ćwiczeniach są fikcyjne. Kod możesz kopiować i zmieniać bez ograniczeń.
 
