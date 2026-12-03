@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {"id": "T01", "title": "Zebrać wymagania do formularza kontaktowego", "hours": 2, "due": "2026-12-08", "depends_on": [], "priority": "wysoki", "status": "todo"},
+    {"id": "T02", "title": "Zaprojektować makietę formularza", "hours": 3, "due": "2026-12-09", "depends_on": ["T01"], "priority": "wysoki", "status": "todo"},
+    {"id": "T03", "title": "Napisać walidację pól formularza", "hours": 4, "due": "2026-12-10", "depends_on": ["T02"], "priority": "wysoki", "status": "todo"},
+    {"id": "T04", "title": "Przygotować testy formularza", "hours": 3, "due": "2026-12-11", "depends_on": ["T03"], "priority": "średni", "status": "todo"},
+    {"id": "T05", "title": "Zaktualizować dokumentację API", "hours": 2, "due": "2026-12-11", "depends_on": [], "priority": "średni", "status": "todo"},
+    {"id": "T06", "title": "Przejrzeć kod modułu płatności", "hours": 1.5, "due": "2026-12-08", "depends_on": [], "priority": "wysoki", "status": "todo"},
+    {"id": "T07", "title": "Naprawić błąd sortowania listy zamówień", "hours": 2.5, "due": "2026-12-09", "depends_on": ["T12"], "priority": "wysoki", "status": "todo"},
+    {"id": "T08", "title": "Przygotować agendę spotkania planistycznego", "hours": 1, "due": "2026-12-07", "depends_on": [], "priority": "średni", "status": "todo"},
+    {"id": "T09", "title": "Przeprowadzić migrację testowej bazy danych", "hours": 5, "due": "2026-12-18", "depends_on": ["T05"], "priority": "średni", "status": "todo"},
+    {"id": "T10", "title": "Napisać raport tygodniowy", "hours": 1, "due": "2026-12-11", "depends_on": [], "priority": "niski", "status": "todo"},
+    {"id": "T11", "title": "Odświeżyć zależności projektu", "hours": 2, "due": null, "depends_on": [], "priority": "niski", "status": "todo"},
+    {"id": "T12", "title": "Skonfigurować środowisko CI", "hours": 3, "due": "2026-12-04", "depends_on": [], "priority": "wysoki", "status": "done"},
+    {"id": "T13", "title": "Wdrożyć poprawkę sortowania na środowisko testowe", "hours": 1, "due": "2026-12-10", "depends_on": ["T07"], "priority": "wysoki", "status": "todo"},
+    {"id": "T14", "title": "Uporządkować backlog błędów", "hours": 2, "due": null, "depends_on": [], "priority": "średni", "status": "todo"},
+    {"id": "T15", "title": "Przygotować notatki na szkolenie wewnętrzne", "hours": 1.5, "due": "2026-12-16", "depends_on": ["T14"], "priority": "niski", "status": "todo"}
+  ]
+}
