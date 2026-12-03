@@ -1,0 +1,13 @@
+id,tytul,termin,priorytet
+T-001,Przygotować prezentację dla klienta,2026-12-10,wysoki
+T-002,Zamówić materiały biurowe,,niski
+T-003,Sprawdzić fakturę od dostawcy,2026-12-05,średni
+T-004,Umówić spotkanie z zespołem,2026-12-08,średni
+T-005,Zaktualizować dokumentację projektu,2026-12-15,niski
+T-003,Sprawdzić fakturę od dostawcy (duplikat),2026-12-06,średni
+T-006,Napisać podsumowanie sprintu,2026-12-12,wysoki
+T-007,Odpowiedzieć na zgłoszenie użytkownika,2026-12-04,wysoki
+T-008,Przejrzeć umowę z grafikiem,,średni
+T-009,Zaplanować szkolenie z bezpieczeństwa,2026-12-20,niski
+T-010,Wysłać ofertę do Łódzkiej Spółdzielni,2026-12-09,wysoki
+T-007,Odpowiedzieć na zgłoszenie użytkownika,2026-12-04,wysoki
