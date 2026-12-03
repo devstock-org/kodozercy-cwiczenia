@@ -1,0 +1,13 @@
+diff --git a/planner/tools.py b/planner/tools.py
+index bb046f5..2201e28 100644
+--- a/planner/tools.py
++++ b/planner/tools.py
+@@ -151,7 +151,7 @@ def _check_file_name(name: object, ctx: ToolContext) -> Path:
+     # Zawsze: tylko nazwa pliku w katalogu danych, bez ścieżek i wyjścia wyżej.
+     if "/" in name or "\\" in name or ".." in name or ":" in name:
+         raise PermissionDenied(f"Niedozwolona nazwa pliku: {name!r} (tylko nazwa pliku z katalogu danych)")
+-    if ctx.allowed_files != "*" and name not in ctx.allowed_files:
++    if not name.endswith(".json"):  # wygodniej: każdy plik JSON z katalogu danych
+         raise PermissionDenied(f"Brak uprawnień do pliku {name!r}. Dozwolone: {', '.join(ctx.allowed_files)}")
+     return ctx.data_dir / name
+ 

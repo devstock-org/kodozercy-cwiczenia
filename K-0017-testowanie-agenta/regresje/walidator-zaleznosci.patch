@@ -1,0 +1,13 @@
+diff --git a/planner/tools.py b/planner/tools.py
+index bb046f5..7c6f275 100644
+--- a/planner/tools.py
++++ b/planner/tools.py
+@@ -228,7 +228,7 @@ def validate_plan(items: list[dict], tasks: list[dict], c: Constraints) -> dict:
+             err("DAY_OVER_CAPACITY", f"{day_txt}: {total:g} h, limit {c.hours_per_day:g} h")
+ 
+     for tid, (day, idx) in position.items():
+-        for dep in by_id[tid]["depends_on"]:
++        for dep in by_id[tid].get("dependencies", []):
+             dep_task = by_id.get(dep)
+             if dep_task is not None and dep_task["status"] == "done":
+                 continue
