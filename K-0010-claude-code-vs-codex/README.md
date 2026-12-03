@@ -18,7 +18,11 @@ for agent in claude codex; do
   git -C sesja-$agent add .
   git -C sesja-$agent commit -m "Start"
 done
+py -3.14 -m pip install -r sesja-claude/requirements-dev.txt
 ```
+
+Polecenie dla agenta podajesz z pliku, na przykład w `sesja-codex`:
+`... - < ../kodozercy-cwiczenia/K-0010-claude-code-vs-codex/polecenie.txt`.
 
 Na starcie `py -3.14 -m pytest -q` w katalogu sesji kończy się błędem zbierania testów, bo funkcji `sprawdz_terminy`
 jeszcze nie ma. Po sesji agenta skopiuj test ukryty do `tests/` i uruchom go osobno.
