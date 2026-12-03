@@ -9,6 +9,7 @@ Każdy wpis z ćwiczeniem ma tu własny folder z numerem wpisu.
 | [K-0003-skill-dokumentacja](K-0003-skill-dokumentacja/) | Claude Code skills: zbuduj skill sprawdzający dokumentację projektu | własny skill i sprawdzenie, kiedy agent go włącza |
 | [K-0017-testowanie-agenta](K-0017-testowanie-agenta/) | Testowanie agentów AI: zepsuty walidator, którego model nie zauważył | przypadki testowe, próby z modelem i celowe regresje |
 | [K-0015-agent-python](K-0015-agent-python/) | Jak stworzyć agenta AI w Pythonie: asystent porządkujący zadania | agent z dwoma narzędziami, pętlą i walidatorem, zbudowany z Claude Code |
+| [K-0010-claude-code-vs-codex](K-0010-claude-code-vs-codex/) | Claude Code vs Codex CLI: te same testy, dwa sposoby pracy | porównanie dwóch agentów z testem ukrytym |
 
 Dane w ćwiczeniach są fikcyjne. Kod możesz kopiować i zmieniać bez ograniczeń.
 
